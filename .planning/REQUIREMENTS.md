@@ -100,20 +100,55 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| FOUND-01~08 | Phase 1 | Pending |
-| ENTI-01~08 | Phase 2 | Pending |
-| ANAL-01~05 | Phase 3 | Pending |
-| COLL-01~07 | Phase 4 | Pending |
-| COLL-06~07 | Phase 5 | Pending |
-| DASH-01~09 | Phase 6 | Pending |
-| REPO-01 | Phase 7 | Pending |
-| INFR-01~05 | Phase 7 | Pending |
+| FOUND-01 | Phase 1 | Pending |
+| FOUND-02 | Phase 1 | Pending |
+| FOUND-03 | Phase 1 | Pending |
+| FOUND-04 | Phase 1 | Pending |
+| FOUND-05 | Phase 1 | Pending |
+| FOUND-06 | Phase 1 | Pending |
+| FOUND-07 | Phase 1 | Pending |
+| FOUND-08 | Phase 1 | Pending |
+| ENTI-01 | Phase 2 | Pending |
+| ENTI-02 | Phase 2 | Pending |
+| ENTI-03 | Phase 2 | Pending |
+| ENTI-04 | Phase 2 | Pending |
+| ENTI-05 | Phase 2 | Pending |
+| ENTI-06 | Phase 2 | Pending |
+| ENTI-07 | Phase 2 | Pending |
+| ENTI-08 | Phase 2 | Pending |
+| ANAL-01 | Phase 3 | Pending |
+| ANAL-02 | Phase 3 | Pending |
+| COLL-01 | Phase 4 | Pending |
+| COLL-02 | Phase 4 | Pending |
+| COLL-03 | Phase 4 | Pending |
+| COLL-04 | Phase 4 | Pending |
+| COLL-05 | Phase 4 | Pending |
+| COLL-06 | Phase 5 | Pending |
+| COLL-07 | Phase 5 | Pending |
+| ANAL-03 | Phase 6 | Pending |
+| ANAL-04 | Phase 6 | Pending |
+| ANAL-05 | Phase 6 | Pending |
+| DASH-01 | Phase 7 | Pending |
+| DASH-02 | Phase 7 | Pending |
+| DASH-03 | Phase 7 | Pending |
+| DASH-04 | Phase 7 | Pending |
+| DASH-05 | Phase 7 | Pending |
+| DASH-06 | Phase 7 | Pending |
+| DASH-07 | Phase 7 | Pending |
+| DASH-08 | Phase 7 | Pending |
+| DASH-09 | Phase 7 | Pending |
+| REPO-01 | Phase 8 | Pending |
+| INFR-01 | Phase 8 | Pending |
+| INFR-02 | Phase 8 | Pending |
+| INFR-03 | Phase 8 | Pending |
+| INFR-04 | Phase 8 | Pending |
+| INFR-05 | Phase 8 | Pending |
 
 **Coverage:**
-- v1 requirements: 40 total
-- Mapped to phases: 40
+- v1 requirements: 43 total
+- Mapped to phases: 43
 - Unmapped: 0 ✓
 
 ---
 *Requirements defined: 2026-03-21*
-*Last updated: 2026-03-21 after initial definition*
+*Last updated: 2026-03-21 — traceability updated after roadmap creation (corrected COLL-06/07 from dual-phase to Phase 5 only; ANAL-01/02 separated to Phase 3, ANAL-03/04/05 to Phase 6)*
