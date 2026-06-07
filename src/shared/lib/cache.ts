@@ -1,4 +1,4 @@
-import { redis } from "./redis";
+import { cacheRedis as redis } from "./redis";
 
 /**
  * 캐시 키를 생성한다
