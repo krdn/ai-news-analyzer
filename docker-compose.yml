@@ -6,7 +6,7 @@ services:
       POSTGRES_PASSWORD: celeb_pass
       POSTGRES_DB: celeb_news
     ports:
-      - "5437:5432"
+      - "127.0.0.1:5437:5432"
     volumes:
       - postgres_data:/var/lib/postgresql/data
     restart: unless-stopped
@@ -14,7 +14,7 @@ services:
   redis:
     image: redis:7-alpine
     ports:
-      - "6382:6379"
+      - "127.0.0.1:6382:6379"
     volumes:
       - redis_data:/data
     restart: unless-stopped
@@ -24,7 +24,7 @@ services:
       context: .
       dockerfile: Dockerfile
     ports:
-      - "3200:3000"
+      - "127.0.0.1:3200:3000"
     environment:
       DATABASE_URL: postgresql://celeb_user:celeb_pass@postgres:5432/celeb_news
       REDIS_URL: redis://redis:6379
@@ -36,7 +36,7 @@ services:
   ollama:
     image: ollama/ollama
     ports:
-      - "11434:11434"
+      - "127.0.0.1:11434:11434"
     volumes:
       - ollama_data:/root/.ollama
     deploy:
